@@ -11,6 +11,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const SENTENCE =
   "My codebase is a single main.ts that writes this sentence to entry.txt and kills itself if its own joke is one character too long.";
 
+// The joke is self-referential on purpose: the sentence names the exact
+// file, output path and length gate the program itself enforces, so the
+// line stays true only while the program keeps passing its own check.
+
 const OUT_PATH = "/output/entry.txt";
 const MIN_LEN = 1;
 const MAX_LEN = 199;
